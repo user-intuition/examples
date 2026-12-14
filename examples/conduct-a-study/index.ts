@@ -58,7 +58,7 @@ if (!options.live) {
       output(
         await client.request(
           "GET",
-          `${routes.interviews}?study_id=${encodeURIComponent(id)}&status=completed&page=1&page_size=20`,
+          `${routes.interviews}?study_id=${encodeURIComponent(id)}&status=completed&limit=20`,
         ),
       );
     } else if (options.action === "generate-report")

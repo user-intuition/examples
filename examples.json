@@ -12,7 +12,7 @@
       "effects": "Fixture mode has no side effects. Live create/customize/launch/report-generation actions write data; launch starts paid recruitment and requires a separate approval flag.",
       "errors": "Missing study/action inputs, malformed request JSON, a missing launch approval, and HTTP failures stop the operation. An interrupted write may have succeeded; inspect saved state before retrying.",
       "path": "examples/conduct-a-study/index.ts",
-      "sha256": "f8cd9f0bfeb836b06c65f54595edd330775f835fbe825a50afb07a27e927f990",
+      "sha256": "af4f5106e4aa2dd7a0914a9c2bdeb6aa12a008a86a6bbdbab00fd64187f7f873",
       "source_url": "https://raw.githubusercontent.com/user-intuition/examples/main/examples/conduct-a-study/index.ts",
       "documentation": "https://docs.userintuition.ai/api-reference/examples/conduct-a-study"
     },
