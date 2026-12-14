@@ -1,6 +1,6 @@
 /** Public report and research-search shapes checked against the 2026-10-05 OpenAPI. */
 export const routes = {
-  studies: "/api/public/v1/studies/",
+  studies: "/api/public/v1/studies",
   study: (id: string) => `/api/public/v1/studies/${encodeURIComponent(id)}`,
   customize: (id: string) =>
     `/api/public/v1/studies/${encodeURIComponent(id)}/customize-plan`,
@@ -12,8 +12,8 @@ export const routes = {
     `/api/public/v1/studies/${encodeURIComponent(id)}/report?view=full`,
   interview: (id: string) =>
     `/api/public/v1/interviews/${encodeURIComponent(id)}`,
-  interviews: "/api/public/v1/interviews/",
-  search: "/api/public/v1/research/search/",
+  interviews: "/api/public/v1/interviews",
+  search: "/api/public/v1/research/search",
 };
 
 export type Reference = {
