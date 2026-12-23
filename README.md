@@ -43,7 +43,7 @@ npm run results -- --live --study YOUR_STUDY_ID
 
 ## API, MCP, or CLI?
 
-Use REST for direct application code. Use MCP when an agent should discover and call research operations. Use CLI for shell workflows. These examples show one research workflow through different interfaces; do not assume identical argument shapes. See [MCP and CLI walkthrough](docs/mcp-cli.md).
+Use REST for direct application code. Use MCP when an agent should discover and call research operations. Use CLI for shell workflows. The runnable examples in this repository call REST. The [MCP and CLI walkthrough](docs/mcp-cli.md) shows how to run the same workflows from an agent or shell. The default hosted `/mcp` connection advertises 38 tools. The walkthrough also explains how to add `/full/mcp` when you need the full 80-tool catalog.
 
 The research workflow returns evidence. Your agent decides whether it answers the question, compares it with other information, and makes recommendations. Keep sample context and cite original sources when reusing findings.
 
