@@ -4,7 +4,7 @@ See the [public docs](https://docs.userintuition.ai/mcp-server/overview) for cli
 
 ## Hosted MCP
 
-Add `https://mcp.userintuition.ai/mcp` as a remote connector in an OAuth-capable client and complete browser sign-in. This is the default 38-tool catalog. `/research/mcp` advertises the same tools.
+Add `https://mcp.userintuition.ai/mcp` as a remote connector in an OAuth-capable client and complete browser sign-in. This is the default 38-tool catalog.
 
 For webhooks, external-panel administration, advanced exports, or advanced Research Hub operations, add `https://mcp.userintuition.ai/full/mcp` as a separate remote connector, for example **User Intuition (Full)**. Complete browser sign-in for that URL and select the new connection to discover all 80 tools. Your workspace permissions still apply.
 
