@@ -15,7 +15,7 @@ Try these workflows with the default connection:
 | Workflow | Prompt | Tools |
 | --- | --- | --- |
 | Conduct a study | Help me plan interviews about why customers hesitate before trying our product. Ask for missing audience details. Show the saved plan and recruitment estimate before launching anything. | `create_study`, `customize_study`, `get_job` for queued planning, `get_study`, `review_study`, and `estimate_panel` for panel recruitment. After explicit approvals, `launch_panel` and `approve_panel_launch` when required. Track fielding with `get_fielding_progress`. |
-| Retrieve study results | Retrieve this study's report, check evidence coverage and freshness, then open the source interview behind a participant answer. | `get_study_report` and `get_interview`. |
+| Retrieve study results | Show this study's report overview, check evidence coverage and freshness, then open an interview cited in the report. | `get_study_report` with `overview`, `evidence_coverage`, and `references`, then `get_interview`. |
 | Search research | Search these studies for price objections. Return relevant evidence with sources and sample context. | `search_research` with the selected IDs in `filters.study_ids`. Follow report or interview sources with `get_study_report` or `get_interview`. |
 
 ## Local stdio
